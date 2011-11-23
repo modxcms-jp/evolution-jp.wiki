@@ -19,3 +19,4 @@ Welcome to the evolution-jp wiki!
 * テンプレート・チャンク・スニペット・ユーザなどを階層管理できるようにする
 * チャンクやスニペットにpub_date・unpub_dateを実装。できるだけdocumentObjectの構造に倣う
 * エクスポート機能を充実させて、パブリッシュ感覚で本格的なサイトを出力できるようにする
+* /manager/includes/ ディレクトリをmanager領域と分離(コア領域として明示する)
