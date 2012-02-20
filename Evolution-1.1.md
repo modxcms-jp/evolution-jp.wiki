@@ -7,16 +7,13 @@
 * /manager/ - 管理画面関係
 * /assets/ - coreの働きを補うplugins・snippets・modulesなどを管理
 * /content/ - images・mediaなど
-* /temp/ cache・backupなど。ドキュメントルート外への移動も可
+* /temp/ cache・import・export・backupなど。ドキュメントルート外への移動も可
 
 その他
 
 * docs
-* export
-* files
-* import
 * js
 * site
 * templates
 
-上記ディレクトリの扱いを検討中。siteディレクトリはEtomiteから引き継いでるだけなので廃止してもいい
+上記ディレクトリの扱いは検討中。siteディレクトリはEtomiteから引き継いでるだけなので廃止してもいい
