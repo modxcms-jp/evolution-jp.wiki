@@ -1,0 +1,1 @@
+base_path・base_urlなど、path・dir・urlの使い分けが定まっていない。どこかのタイミングでしっかりFIXしたい
