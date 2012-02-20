@@ -9,6 +9,8 @@
 * /content/ - images・mediaなど
 * /temp/ cache・backupなど
 
+その他
+
 * docs
 * export
 * files
