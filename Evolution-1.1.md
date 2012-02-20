@@ -3,7 +3,7 @@
 シンプルさがEvoのいいところだけど、整理にはなってないから使い込むとつらい。以下のような構成を検討
 
 ## トップレベル
-* /core/ - 現在のmanager/includes/ディレクトリ相当を想定
+* /core/ - 現在のmanager/includes/ディレクトリ相当を想定。ドキュメントルート外への移動も可
 * /manager/ - 管理画面関係
 * /assets/ - coreの働きを補うplugins・snippets・modulesなどを管理
 * /content/ - images・mediaなど
