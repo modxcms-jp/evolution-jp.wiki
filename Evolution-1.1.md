@@ -7,7 +7,7 @@
 * /manager/ - 管理画面関係
 * /assets/ - coreの働きを補うplugins・snippets・modulesなどを管理
 * /content/ - images・mediaなど
-* /temp/ cache・backupなど
+* /temp/ cache・backupなど。ドキュメントルート外への移動も可
 
 その他
 
